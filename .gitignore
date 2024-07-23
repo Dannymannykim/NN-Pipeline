@@ -4,3 +4,5 @@ env/
 venv/
 envs/
 /envs/
+__pycache__/
+datasets/
